@@ -2,11 +2,17 @@
 
 ### AI-Powered Restaurant Demand Forecasting and Inventory Optimization System
 
-![Python](https://img.shields.io/badge/Python-3.11-blue)
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Forecasting-orange)
-![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,sklearn,sqlite,postgres" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-Demand%20Forecasting-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" />
+</p>
 
 ---
 
@@ -123,42 +129,56 @@ flowchart TD
 ## 🛠️ Technology Stack
 
 ### Programming Language
+
+<img src="https://skillicons.dev/icons?i=python" height="55"/>
+
 - Python
 
 ### Data Science & Machine Learning
-- Pandas
-- NumPy
-- Scikit-learn
-- LightGBM
+
+<img src="https://skillicons.dev/icons?i=sklearn" height="55"/>
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn)
+![LightGBM](https://img.shields.io/badge/LightGBM-228B22?style=for-the-badge)
 
 ### Forecasting
-- StatsForecast
-- HierarchicalForecast
-- ARIMA
-- ETS
+
+![StatsForecast](https://img.shields.io/badge/StatsForecast-00599C?style=for-the-badge)
+![HierarchicalForecast](https://img.shields.io/badge/HierarchicalForecast-008080?style=for-the-badge)
+![ARIMA](https://img.shields.io/badge/ARIMA-Forecasting-orange?style=for-the-badge)
+![ETS](https://img.shields.io/badge/ETS-Forecasting-blue?style=for-the-badge)
 
 ### Backend
+
+<img src="https://skillicons.dev/icons?i=fastapi" height="55"/>
+
 - FastAPI
 
 ### Frontend & Dashboard
-- Streamlit
-- HTML
-- CSS
+
+<img src="https://skillicons.dev/icons?i=html,css" height="55"/>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### Database
+
+<img src="https://skillicons.dev/icons?i=sqlite,postgres" height="55"/>
+
 - SQLite
 - PostgreSQL (Optional)
 
 ### Data Visualization
-- Matplotlib
-- Plotly
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly)
 
 ### Development Tools
-- Visual Studio Code
-- Jupyter Notebook
-- Git
-- GitHub
 
+<img src="https://skillicons.dev/icons?i=vscode,git,github" height="55"/>
+
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ---
 
 ## 📊 Forecasting Techniques
