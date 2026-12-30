@@ -1,6 +1,10 @@
-# 🍽️ Restaurant Demand Forecasting
+<h1 align="center">
+  🍽️ Restaurant Demand Forecasting
+</h1>
 
-### AI-Powered Restaurant Demand Forecasting and Inventory Optimization System
+<h3 align="center">
+  AI-Powered Restaurant Demand Forecasting and Inventory Optimization System
+</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,sklearn,sqlite,postgres" />
@@ -14,6 +18,7 @@
   <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" />
 </p>
 
+<hr>
 ---
 
 ## 📌 Project Information
