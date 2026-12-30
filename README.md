@@ -214,68 +214,6 @@ restaurant-demand-forecasting/
 
 ---
 
-## 📥 Installation
-
-### Clone the repository
-
-```bash
-git clone https://github.com/TanishqGhadge10/restaurant-demand-forecasting.git
-```
-
-### Navigate to the project directory
-
-```bash
-cd restaurant-demand-forecasting
-```
-
-### Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-### Activate the virtual environment
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Linux / macOS:
-
-```bash
-source venv/bin/activate
-```
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the dashboard
-
-```bash
-streamlit run app/dashboard.py
-```
-
-> These commands will be available after the application
-> and dependency files are implemented.
-
----
-
-## 📈 Expected Outcomes
-
-- Accurate and consistent demand forecasts across hierarchy levels.
-- Reduced food wastage.
-- Improved inventory planning.
-- Better purchasing decisions.
-- Reduced ingredient shortages.
-- Interactive restaurant analytics dashboard.
-
----
-
 ## 🗓️ Development Roadmap
 
 | Phase | Task | Status |
@@ -300,14 +238,6 @@ streamlit run app/dashboard.py
 - Automated supplier ordering
 - Ingredient expiry tracking
 - Cloud-based deployment
-
----
-
-## 📄 Project Documentation
-
-The complete project proposal is available in the `docs` folder.
-
-[View Project Proposal](docs/project_proposal.pdf)
 
 ---
 
